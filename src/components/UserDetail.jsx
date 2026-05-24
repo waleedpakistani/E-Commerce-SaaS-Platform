@@ -10,6 +10,8 @@ import "./page.css";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
+// UserDetail
+
 export const UserDetail = () => {
   const [openPopup, setOpenPopup] = useState(false);
   const userId = localStorage.getItem("userId");
