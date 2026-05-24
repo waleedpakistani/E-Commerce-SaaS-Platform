@@ -1,0 +1,12 @@
+import { useQuery } from "@tanstack/react-query";
+import axios from "axios";
+
+export const GetAllOrder = () => {
+  return useQuery({
+    queryKey: ["all-orders"],
+    queryFn: async () => {
+      const res = await axios.get("http://localhost:3000/order");
+      return res.data;
+    },
+  });
+};

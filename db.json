@@ -1,0 +1,297 @@
+{
+  "users": [
+    {
+      "id": "a46a",
+      "fullName": "Waleed Ahmad",
+      "email": "waleed@gmail.com",
+      "password": "waleed123",
+      "accountType": "Seller",
+      "date": "5/15/2026, 4:55:30 PM"
+    },
+    {
+      "id": "b5ab",
+      "fullName": "Andrew John",
+      "email": "andrew@example.com",
+      "password": "12345678",
+      "accountType": "Seller",
+      "date": "5/15/2026, 4:58:54 PM"
+    },
+    {
+      "id": "208a",
+      "fullName": "Azeem Haider",
+      "email": "azeemhaider@gmail.com",
+      "password": "azeem098",
+      "accountType": "Buyer",
+      "date": "5/15/2026, 4:59:54 PM"
+    },
+    {
+      "id": "dd6d",
+      "fullName": "Sarah Smith",
+      "email": "sarah@buyer.com",
+      "password": "sarah1234",
+      "accountType": "Buyer",
+      "date": "5/15/2026, 5:42:16 PM"
+    },
+    {
+      "id": "c68e",
+      "fullName": "John Smith",
+      "email": "johnsmith@example.com",
+      "password": "john123",
+      "accountType": "Admin",
+      "date": "5/16/2026, 6:53:52 PM"
+    },
+    {
+      "id": "cbb3",
+      "fullName": "Emma Watson",
+      "email": "emmawatson@gmail.com",
+      "password": "12345678",
+      "accountType": "Buyer",
+      "date": "5/23/2026, 7:39:04 PM"
+    }
+  ],
+  "categories": [
+    {
+      "id": "0a65",
+      "date": "5/15/2026, 4:55:30 PM",
+      "userId": "a46a",
+      "categories": "Clothing"
+    },
+    {
+      "id": "263c",
+      "date": "5/15/2026, 4:58:54 PM",
+      "userId": "a46a",
+      "categories": "Shoes"
+    },
+    {
+      "id": "3ce5",
+      "date": "5/15/2026, 5:42:16 PM",
+      "userId": "b5ab",
+      "categories": "Electronics"
+    }
+  ],
+  "products": [
+    {
+      "id": "7426",
+      "userId": "a46a",
+      "productName": "Organic Cotton T-Shirt",
+      "date": "5/15/2026, 4:55:30 PM",
+      "productDescription": "Premium Organic Cotton T-Shirt made from 100% sustainably sourced  cotton for all-day comfort and breathability.",
+      "productPrice": "1700",
+      "productCategory": "Clothing",
+      "productBrand": "Zara Man",
+      "productStock": "10",
+      "productMaterial": "Organic Cotton",
+      "productSize": "SM,MD,LG,XL",
+      "productWeight": "120g-160g",
+      "productColor": "White,Black,Navy Blue",
+      "productWarranty": "2 years",
+      "productFitType": "Regular Fit",
+      "productImage": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800"
+    },
+    {
+      "id": "7751",
+      "userId": "a46a",
+      "productName": "Running Shoes",
+      "date": "5/15/2026, 5:42:16 PM",
+      "productDescription": "Running shoes are lightweight shoes designed for comfort, shock absorption, and better grip while running. They help reduce injury and improve performance.",
+      "productPrice": "2800",
+      "productCategory": "Shoes",
+      "productBrand": "Adidas",
+      "productStock": "5",
+      "productMaterial": "lightweight & airy",
+      "productSize": "SM,MD",
+      "productWeight": "350g",
+      "productColor": "White,Black,Navy Blue,Orange",
+      "productWarranty": "3 years",
+      "productFitType": "Regular Fit",
+      "productImage": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?q=80&w=800"
+    },
+    {
+      "id": "e816",
+      "userId": "a46a",
+      "productName": "Leather Jacket",
+      "date": "5/15/2026, 4:59:54 PM",
+      "productDescription": "A leather jacket is a stylish and durable outerwear made from real or faux leather. It provides warmth, protection, and a classic fashionable look.",
+      "productPrice": "10000",
+      "productCategory": "Clothing",
+      "productBrand": "Zara Man",
+      "productStock": "2",
+      "productMaterial": "Genuine Leather",
+      "productSize": "SM,MD,LG,XL",
+      "productWeight": "750g",
+      "productColor": "Black,Brown",
+      "productWarranty": "6 years",
+      "productFitType": "Regular Fit",
+      "productImage": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?q=80&w=800"
+    },
+    {
+      "id": "0e7e",
+      "userId": "b5ab",
+      "productName": "Head Phones",
+      "date": "5/15/2026, 4:58:54 PM",
+      "productDescription": "Headphones are audio devices worn on the ears to listen to music, calls, or games privately. They deliver clear sound and better focus without outside noise.",
+      "productPrice": "2000",
+      "productCategory": "Electronics",
+      "productBrand": "Apple",
+      "productStock": "3",
+      "productMaterial": "ABS Plastic + PU Leather Ear Cushions",
+      "productSize": "Adjustable (On-ear / Over-ear)",
+      "productWeight": "250g",
+      "productColor": "Black",
+      "productWarranty": "6 months",
+      "productFitType": "Over-Ear Fit (Adjustable Headband)",
+      "productImage": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    },
+    {
+      "id": "0bfb",
+      "userId": "a46a",
+      "productName": "Classic Hat",
+      "date": "5/16/2026, 6:53:52 PM",
+      "productDescription": "A classic hat is a simple, stylish, and timeless accessory.",
+      "productPrice": "800",
+      "productCategory": "Clothing",
+      "productBrand": "Addidas",
+      "productStock": "4",
+      "productMaterial": "Wool Blend (Cotton + Polyester)",
+      "productSize": "Adjustable (56–60 cm)",
+      "productWeight": "120g",
+      "productColor": "Black, Brown, Beige, Navy Blue",
+      "productWarranty": "3 Months",
+      "productFitType": "Adjustable Fit",
+      "productImage": "https://i.ibb.co/cvpntL1/hats.png"
+    }
+  ],
+  "cartItems": [],
+  "wishlist": [
+    {
+      "id": "22ae",
+      "userId": "208a",
+      "wishlistId": "7426"
+    },
+    {
+      "id": "07f3",
+      "userId": "208a",
+      "wishlistId": "e816"
+    }
+  ],
+  "shippingInfo": [
+    {
+      "id": "2d6a",
+      "userId": "208a",
+      "shippingDate": "5/16/2026, 6:53:52 PM",
+      "fullName": "Azeem Hiader",
+      "email": "azeem@gmail.com",
+      "contactNumber": "03324901142",
+      "addressLine1": "Badar Colony Near Education Office Model Town Street 1,Pattkoi",
+      "addressLine2": "Badar Colony Near Education Office Model Town Street 1,Pattkoi",
+      "city": "Pattkoi",
+      "state": "Punjab",
+      "zipCode": "10001",
+      "country": "Pakistan"
+    },
+    {
+      "id": "4b7e",
+      "userId": "dd6d",
+      "shippingDate": "5/21/2026",
+      "fullName": "Sarah Smith",
+      "email": "sarah@gmail.com",
+      "contactNumber": "+923008054368",
+      "addressLine1": "Bharia Town Street 4 House No 45,Lahore",
+      "addressLine2": "Bharia Town Street 4 House No 45,Lahore",
+      "city": "Lahore",
+      "state": "Punjab",
+      "zipCode": "73933",
+      "country": "Pakistan"
+    },
+    {
+      "id": "f786",
+      "userId": "cbb3",
+      "shippingDate": "5/23/2026",
+      "fullName": "Emma Watson",
+      "email": "emmawatson@gmail.com",
+      "contactNumber": "+12933838393",
+      "addressLine1": "New York Redmond Road Street 3 House 45",
+      "addressLine2": "New York Redmond Road Street 3 House 45",
+      "city": "New York",
+      "state": "New York",
+      "zipCode": "63833",
+      "country": "America"
+    }
+  ],
+  "order": [
+    {
+      "id": "f985",
+      "userId": "208a",
+      "sellerId": "a46a",
+      "orderDate": "5/19/2026",
+      "products": [
+        {
+          "productId": "7426",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 1785,
+      "status": "Pending"
+    },
+    {
+      "id": "294b",
+      "userId": "dd6d",
+      "sellerId": "a46a",
+      "orderDate": "5/21/2026",
+      "products": [
+        {
+          "productId": "7751",
+          "quantity": 1
+        },
+        {
+          "productId": "e816",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 13440,
+      "status": "Delivered"
+    },
+    {
+      "id": "a67a",
+      "userId": "208a",
+      "sellerId": "a46a",
+      "orderDate": "5/23/2026",
+      "products": [
+        {
+          "productId": "e816",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 10500,
+      "status": "Shipping"
+    },
+    {
+      "id": "d6f5",
+      "userId": "cbb3",
+      "sellerId": "a46a",
+      "orderDate": "5/24/2026",
+      "products": [
+        {
+          "productId": "7751",
+          "quantity": 2
+        }
+      ],
+      "totalPrice": 5880,
+      "status": "Shipping"
+    },
+    {
+      "id": "2af8",
+      "userId": "cbb3",
+      "sellerId": "a46a",
+      "orderDate": "5/24/2026",
+      "products": [
+        {
+          "productId": "e816",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 10500,
+      "status": "Delivered"
+    }
+  ]
+}
